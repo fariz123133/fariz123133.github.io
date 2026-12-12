@@ -9,44 +9,44 @@
   <!-- Tailwind CSS (Play CDN) -->
   <script src="https://cdn.tailwindcss.com"></script>
 
-  <!-- Google Fonts (Inter) -->
+  <!-- Google Fonts: Bangers (judul komik) + Comic Neue (teks) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
 
   <!-- File CSS Eksternal -->
   <link rel="stylesheet" href="style.css">
 </head>
 
-<!-- TIPS KREASI: Ganti bg-white dan text-gray-800 sesuai tema warna favoritmu -->
+<!-- TEMA: Komik — latar krem bertitik halftone, panel bergaris tebal, aksen merah/kuning/biru -->
 
-<body class="bg-white text-gray-800">
+<body class="bg-[#fff6e0] text-[#141414] dots">
 
   <!-- ==================== 1. NAVBAR ==================== -->
-  <header class="sticky top-0 z-50 bg-white border-b border-gray-300">
-    <div class="max-w-4xl mx-auto px-4 h-16 flex items-center justify-between">
+  <header class="sticky top-0 z-50 bg-[#141414] border-b-4 border-black">
+    <div class="max-w-5xl mx-auto px-4 h-16 flex items-center justify-between">
 
       <!-- Nama / Logo -->
-      <a href="#home" class="font-bold text-lg">Hikmal Alfaridzy</a>
+      <a href="#home" class="comic-font text-2xl text-[#ffd23f] tracking-wide -rotate-2 inline-block">Hikmal©</a>
 
       <!-- Menu Navbar Mode Desktop -->
-      <nav class="hidden md:flex gap-6 text-sm">
-        <a href="#about" class="hover:underline">Tentang</a>
-        <a href="#experience" class="hover:underline">Pengalaman</a>
-        <a href="#skills" class="hover:underline">Skills</a>
-        <a href="#projects" class="hover:underline">Projects</a>
-        <a href="#contact" class="hover:underline">Kontak</a>
+      <nav class="hidden md:flex gap-6 comic-font text-white text-lg tracking-wide">
+        <a href="#about" class="hover:text-[#ffd23f]">Tentang</a>
+        <a href="#experience" class="hover:text-[#ffd23f]">Pengalaman</a>
+        <a href="#skills" class="hover:text-[#ffd23f]">Skills</a>
+        <a href="#projects" class="hover:text-[#ffd23f]">Projects</a>
+        <a href="#contact" class="hover:text-[#ffd23f]">Kontak</a>
       </nav>
 
       <!-- Tombol Menu Navbar Mobile -->
-      <button id="menuBtn" class="md:hidden border border-gray-400 px-3 py-1 rounded text-sm">
+      <button id="menuBtn" class="md:hidden comic-font text-sm bg-[#ffd23f] text-black border-2 border-black px-3 py-1 rounded">
         ☰ Menu
       </button>
     </div>
 
-    <!-- Menu Navigasi Mobile (Muncul melayang di depan konten saat tombol diklik) -->
+    <!-- Menu Navigasi Mobile -->
     <nav id="mobileMenu"
-      class="hidden md:hidden absolute top-full left-0 w-full z-50 bg-gray-50 border-y border-gray-300 shadow-md px-4 py-3 space-y-2 text-sm">
+      class="hidden md:hidden absolute top-full left-0 w-full z-50 bg-[#ffd23f] border-b-4 border-black shadow-lg px-4 py-3 space-y-2 comic-font text-black">
       <a href="#about" class="block py-1">Tentang</a>
       <a href="#experience" class="block py-1">Pengalaman</a>
       <a href="#skills" class="block py-1">Skills</a>
@@ -58,154 +58,190 @@
 
   <!-- ==================== 2. HERO (PERKENALAN) ==================== -->
   <main>
-    <section id="home" class="max-w-4xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-8 items-center">
+    <section id="home" class="relative overflow-hidden bg-[#f0533f] border-b-4 border-black">
+      <div class="rays" aria-hidden="true"></div>
+      <div class="relative max-w-5xl mx-auto px-4 py-16 grid md:grid-cols-2 gap-10 items-center">
 
-      <!-- Teks Perkenalan -->
-      <div>
-        <p class="text-sm text-gray-500 mb-2">Halo, perkenalkan saya</p>
-        <h1 class="text-3xl md:text-4xl font-bold mb-3">Muhammad Hikmal Alfaridzy Bachtiar</h1>
-        <p class="text-gray-600 mb-6">
-          Mahasiswa D4 Teknologi Rekayasa Komputer di Politeknik Negeri Semarang, fokus pada IoT, embedded systems, dan jaringan.
-        </p>
+        <!-- Teks Perkenalan -->
+        <div class="relative z-10">
+          <div class="comic-bubble inline-block mb-3">
+            <p class="text-sm font-bold">Halo, perkenalkan saya</p>
+          </div>
+          <h1 class="comic-font text-5xl md:text-6xl leading-[0.95] text-white comic-outline mb-4">Muhammad Hikmal
+            Alfaridzy Bachtiar</h1>
+          <p class="text-white font-bold mb-6 max-w-md">
+            Mahasiswa D4 Teknologi Rekayasa Komputer di Politeknik Negeri Semarang, fokus pada IoT, embedded systems,
+            dan jaringan.
+          </p>
 
-        <!-- Tombol Aksi (TIPS: Ganti bg-gray-800 ke warna favoritmu, misal bg-blue-600) -->
-        <div class="flex flex-wrap gap-3">
-          <a href="#projects" class="bg-gray-800 text-white px-4 py-2 rounded text-sm">
-            Lihat Project
-          </a>
-          <a href="assets/CV_Muhammad_Hikmal.pdf" target="_blank" rel="noopener noreferrer"
-            class="border border-gray-400 px-4 py-2 rounded text-sm">
-            Buka CV
-          </a>
+          <!-- Tombol Aksi -->
+          <div class="flex flex-wrap gap-3">
+            <a href="#projects" class="comic-btn bg-[#ffd23f] text-black">
+              Lihat Project
+            </a>
+            <a href="assets/CV_Muhammad_Hikmal.pdf" target="_blank" rel="noopener noreferrer"
+              class="comic-btn bg-white text-black">
+              Buka CV
+            </a>
+          </div>
         </div>
-      </div>
 
-      <!-- Contoh Implementasi Foto Profil (Ganti file profil.jpeg di folder assets dengan fotomu) -->
-      <div class="w-56 sm:w-64 md:w-72 aspect-square mx-auto bg-gray-100 rounded-2xl overflow-hidden flex items-center justify-center">
-        <img src="assets/photo-profile.jpg" alt="Foto Hikmal Alfaridzy" class="w-full h-full object-cover">
-      </div>
+        <!-- Foto Profil -->
+        <div class="relative mx-auto">
+          <span class="sticker sticker-1">IoT!</span>
+          <span class="sticker sticker-2">MikroTik</span>
+          <div class="w-56 sm:w-64 md:w-72 aspect-square mx-auto overflow-hidden comic-panel bg-gray-100">
+            <img src="assets/photo-profile.jpg" alt="Foto Hikmal Alfaridzy" class="w-full h-full object-cover">
+          </div>
+        </div>
 
+      </div>
     </section>
 
 
     <!-- ==================== 3. TENTANG SAYA (ABOUT) ==================== -->
-    <section id="about" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
-      <div class="max-w-3xl mx-auto text-center">
-        <h2 class="text-2xl font-bold mb-4">Tentang Saya</h2>
-        <p class="text-gray-600 leading-relaxed">
-          Saya mahasiswa Teknologi Rekayasa Komputer di Politeknik Negeri Semarang, dengan latar belakang SMK jurusan
-          Elektronika Daya dan Komunikasi. Saya tertarik pada Internet of Things, embedded systems, arsitektur
-          komputer, dan jaringan MikroTik. Saat ini saya juga menjadi Co-Founder di Microim.
-        </p>
+    <section id="about" class="py-16 px-4">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="comic-font text-4xl text-center mb-8 comic-outline-dark">Tentang Saya</h2>
+        <div class="comic-panel bg-white p-6 relative">
+          <span class="caption-tag">Sementara itu...</span>
+          <p class="leading-relaxed font-semibold pt-2">
+            Saya mahasiswa Teknologi Rekayasa Komputer di Politeknik Negeri Semarang, dengan latar belakang SMK
+            jurusan Elektronika Daya dan Komunikasi. Saya tertarik pada Internet of Things, embedded systems,
+            arsitektur komputer, dan jaringan MikroTik. Saat ini saya juga menjadi Co-Founder di Microim.
+          </p>
+        </div>
       </div>
     </section>
 
 
     <!-- ==================== 4. PENGALAMAN / PENDIDIKAN ==================== -->
-    <section id="experience" class="max-w-3xl mx-auto py-14 px-4">
-      <h2 class="text-2xl font-bold text-center mb-8">Pengalaman dan Pendidikan</h2>
+    <section id="experience" class="bg-[#2f6bff] border-y-4 border-black py-16 px-4 dots-dark">
+      <div class="max-w-3xl mx-auto">
+        <h2 class="comic-font text-4xl text-center mb-10 text-white comic-outline">Pengalaman dan Pendidikan</h2>
 
-      <div class="space-y-4">
-        <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag div -->
-        <!-- Item 1 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2026 - Sekarang</p>
-          <h3 class="font-semibold text-lg">Co-Founder — Microim</h3>
-          <p class="text-sm text-gray-600 mt-1">Semarang. Bidang embedded systems dan arsitektur komputer.</p>
-        </div>
+        <div class="space-y-5">
+          <!-- Item 1 -->
+          <div class="comic-panel bg-white p-4 flex gap-4 items-start">
+            <span class="year-tag">2026–Skrg</span>
+            <div>
+              <h3 class="comic-font text-xl">Co-Founder — Microim</h3>
+              <p class="text-sm font-semibold mt-1">Semarang. Bidang embedded systems dan arsitektur komputer.</p>
+            </div>
+          </div>
 
-        <!-- Item 2 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2024 - 2028</p>
-          <h3 class="font-semibold text-lg">Politeknik Negeri Semarang</h3>
-          <p class="text-sm text-gray-600 mt-1">D4 Teknologi Rekayasa Komputer.</p>
-        </div>
+          <!-- Item 2 -->
+          <div class="comic-panel bg-white p-4 flex gap-4 items-start">
+            <span class="year-tag">2024–2028</span>
+            <div>
+              <h3 class="comic-font text-xl">Politeknik Negeri Semarang</h3>
+              <p class="text-sm font-semibold mt-1">D4 Teknologi Rekayasa Komputer.</p>
+            </div>
+          </div>
 
-        <!-- Item 3 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2022</p>
-          <h3 class="font-semibold text-lg">Engineer Intern — PT Graha Service Indonesia</h3>
-          <p class="text-sm text-gray-600 mt-1">Perbaikan perangkat elektronik di Samsung Authorized Service Center Semarang.</p>
-        </div>
+          <!-- Item 3 -->
+          <div class="comic-panel bg-white p-4 flex gap-4 items-start">
+            <span class="year-tag">2022</span>
+            <div>
+              <h3 class="comic-font text-xl">Engineer Intern — PT Graha Service Indonesia</h3>
+              <p class="text-sm font-semibold mt-1">Perbaikan perangkat elektronik di Samsung Authorized Service
+                Center Semarang.</p>
+            </div>
+          </div>
 
-        <!-- Item 4 -->
-        <div class="border border-gray-300 rounded-lg p-4 bg-white">
-          <p class="text-xs text-gray-500">2020 - 2024</p>
-          <h3 class="font-semibold text-lg">SMK Negeri 7 Semarang</h3>
-          <p class="text-sm text-gray-600 mt-1">Teknik Elektronika Daya dan Komunikasi, program 4 tahun.</p>
+          <!-- Item 4 -->
+          <div class="comic-panel bg-white p-4 flex gap-4 items-start">
+            <span class="year-tag">2020–2024</span>
+            <div>
+              <h3 class="comic-font text-xl">SMK Negeri 7 Semarang</h3>
+              <p class="text-sm font-semibold mt-1">Teknik Elektronika Daya dan Komunikasi, program 4 tahun.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
 
     <!-- ==================== 5. SKILLS ==================== -->
-    <section id="skills" class="bg-gray-50 border-y border-gray-200 py-14 px-4">
+    <section id="skills" class="py-16 px-4">
       <div class="max-w-3xl mx-auto text-center">
-        <h2 class="text-2xl font-bold mb-6">Skills</h2>
+        <h2 class="comic-font text-4xl mb-10 comic-outline-dark">Jurus Andalan</h2>
 
-        <!-- Daftar Badge Skill (copy-paste tag span untuk menambah skill) -->
-        <div class="flex flex-wrap justify-center gap-3">
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">IoT & Embedded (ESP32, Arduino, LoRa)</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">Jaringan MikroTik (MTCNA, MTCRE)</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">Perbaikan Hardware & PCB</span>
-          <span class="px-4 py-1.5 border border-gray-300 rounded-full bg-white text-sm">Go, Python, Flutter, PostgreSQL</span>
+        <div class="flex flex-wrap justify-center gap-4">
+          <span class="skill-badge bg-[#ffd23f] rotate-[-3deg]">IoT & Embedded (ESP32, Arduino, LoRa)</span>
+          <span class="skill-badge bg-[#f0533f] text-white rotate-2">Jaringan MikroTik (MTCNA, MTCRE)</span>
+          <span class="skill-badge bg-[#2f6bff] text-white rotate-[-2deg]">Perbaikan Hardware & PCB</span>
+          <span class="skill-badge bg-[#25b47e] text-white rotate-3">Go, Python, Flutter, PostgreSQL</span>
         </div>
       </div>
     </section>
 
 
     <!-- ==================== 6. PROJECTS ==================== -->
-    <section id="projects" class="max-w-4xl mx-auto py-14 px-4">
-      <h2 class="text-2xl font-bold text-center mb-8">Projects</h2>
+    <section id="projects" class="bg-[#141414] py-16 px-4 dots-dark">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="comic-font text-4xl text-center mb-10 text-white comic-outline">Portofolio Project</h2>
 
-      <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
-        <!-- bisa ditambahkan lagi dengan copy-paste bagian kode yang dibungkus oleh tag article -->
-        <!-- Card Project 1 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div class="aspect-square bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
-            <img src="assets/project-otter.png" alt="Prototipe rumah pintar OTTER" class="w-full h-full object-cover">
-          </div>
-          <h3 class="font-semibold text-base mb-1">OTTER (Omah Pinter)</h3>
-          <p class="text-sm text-gray-600">Rumah pintar IoT: dua ESP32, akses RFID, backend Go dengan MQTT, aplikasi Flutter, dan deteksi anomali dengan Isolation Forest. Proyek tim, 2026.</p>
-        </article>
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <!-- Card Project 1 -->
+          <article class="comic-panel bg-white overflow-hidden">
+            <div class="aspect-square overflow-hidden border-b-4 border-black">
+              <img src="assets/project-otter.png" alt="Prototipe rumah pintar OTTER" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="comic-font text-lg mb-1">OTTER (Omah Pinter)</h3>
+              <p class="text-sm font-semibold">Rumah pintar IoT: dua ESP32, akses RFID, backend Go dengan MQTT,
+                aplikasi Flutter, dan deteksi anomali dengan Isolation Forest. Proyek tim, 2026.</p>
+            </div>
+          </article>
 
-        <!-- Card Project 2 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div class="aspect-square bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
-            <img src="assets/project-surya.png" alt="Trainer panel surya 50 WP" class="w-full h-full object-cover">
-          </div>
-          <h3 class="font-semibold text-base mb-1">Trainer Panel Surya 50 WP</h3>
-          <p class="text-sm text-gray-600">Media praktikum energi terbarukan dengan keluaran DC 12V dan AC 220V. Tugas akhir SMK bernilai A (93/100), 2023.</p>
-        </article>
+          <!-- Card Project 2 -->
+          <article class="comic-panel bg-white overflow-hidden">
+            <div class="aspect-square overflow-hidden border-b-4 border-black">
+              <img src="assets/project-surya.png" alt="Trainer panel surya 50 WP" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="comic-font text-lg mb-1">Trainer Panel Surya 50 WP</h3>
+              <p class="text-sm font-semibold">Media praktikum energi terbarukan dengan keluaran DC 12V dan AC 220V.
+                Tugas akhir SMK bernilai A (93/100), 2023.</p>
+            </div>
+          </article>
 
-        <!-- Card Project 3 -->
-        <article class="border border-gray-300 rounded-xl p-4 bg-white">
-          <div class="aspect-square bg-gray-100 border border-gray-200 rounded-lg mb-3 overflow-hidden">
-            <img src="assets/project-lb.png" alt="Diagram load balancer" class="w-full h-full object-cover">
-          </div>
-          <h3 class="font-semibold text-base mb-1">Load Balancer Tiga Node</h3>
-          <p class="text-sm text-gray-600">Konfigurasi Nginx Round-Robin pada tiga server Linux di VMware vSphere. Tugas kuliah cloud computing.</p>
-        </article>
+          <!-- Card Project 3 -->
+          <article class="comic-panel bg-white overflow-hidden">
+            <div class="aspect-square overflow-hidden border-b-4 border-black">
+              <img src="assets/project-lb.png" alt="Diagram load balancer" class="w-full h-full object-cover">
+            </div>
+            <div class="p-4">
+              <h3 class="comic-font text-lg mb-1">Load Balancer Tiga Node</h3>
+              <p class="text-sm font-semibold">Konfigurasi Nginx Round-Robin pada tiga server Linux di VMware
+                vSphere. Tugas kuliah cloud computing.</p>
+            </div>
+          </article>
 
+        </div>
       </div>
     </section>
   </main>
 
 
   <!-- ==================== 7. KONTAK & FOOTER ==================== -->
-  <footer id="contact" class="bg-gray-100 border-t border-gray-300 py-10 px-4 text-center">
-    <div class="max-w-3xl mx-auto">
-      <h2 class="text-xl font-bold mb-2">Kontak Saya</h2>
-      <p class="text-sm text-gray-600 mb-5">Jangan ragu menghubungi saya melalui tautan di bawah ini</p>
+  <footer id="contact" class="bg-[#ffd23f] border-t-4 border-black py-16 px-4 text-center overflow-hidden">
+    <div class="max-w-3xl mx-auto relative z-10">
+      <div class="comic-panel bg-white inline-block px-8 py-8 md:px-14 md:py-10">
+        <h2 class="comic-font text-4xl md:text-5xl mb-2 comic-outline-dark">Ayo Kolaborasi!</h2>
+        <p class="font-semibold mb-6">Jangan ragu menghubungi saya melalui tautan di bawah ini</p>
 
-      <!-- Link Sosial Media / Kontak -->
-      <div class="flex flex-wrap justify-center gap-6 text-sm font-semibold mb-6">
-        <a href="mailto:farizhikmal94@gmail.com" class="hover:underline">Email</a>
-        <a href="https://www.linkedin.com/in/muhammad-hikmal-alfaridzy-bachtiar-9494a9440/" target="_blank" class="hover:underline">LinkedIn</a>
-        <a href="https://github.com/fariz123133" target="_blank" class="hover:underline">GitHub</a>
+        <!-- Link Sosial Media / Kontak -->
+        <div class="flex flex-wrap justify-center gap-4">
+          <a href="mailto:farizhikmal94@gmail.com" class="comic-btn bg-[#ffd23f] text-black">Email</a>
+          <a href="https://www.linkedin.com/in/muhammad-hikmal-alfaridzy-bachtiar-9494a9440/" target="_blank"
+            class="comic-btn bg-[#2f6bff] text-white">LinkedIn</a>
+          <a href="https://github.com/fariz123133" target="_blank" class="comic-btn bg-[#141414] text-white">GitHub</a>
+        </div>
       </div>
 
-      <p class="text-xs text-gray-500">
+      <p class="text-xs font-bold mt-8">
         © <span id="year">2025</span> Muhammad Hikmal Alfaridzy Bachtiar. Dibuat pada Training Basic Software PCC.
       </p>
     </div>
