@@ -1,6 +1,7 @@
 /* Memberi jarak atas saat klik menu navigasi agar tidak tertutup navbar sticky */
 html {
   scroll-padding-top: 80px;
+  scroll-behavior: smooth;
 }
 
 /* Mengatur font utama halaman */
@@ -58,6 +59,16 @@ main {
   border: 4px solid #141414;
   border-radius: 0.5rem;
   box-shadow: 7px 7px 0 #141414;
+}
+
+/* Efek hover pada card project: terangkat ke atas + bayangan membesar */
+.project-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 12px 12px 0 #141414;
 }
 
 /* Balon ucapan kecil di atas hero */
